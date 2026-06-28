@@ -1,0 +1,18 @@
+export { MockAuthService } from './AuthService';
+export type { AuthService } from './AuthService';
+export { MockJobsService } from './JobsService';
+export type { JobsService } from './JobsService';
+export { MockStudentsService } from './StudentsService';
+export type { StudentsService } from './StudentsService';
+export { MockCompaniesService } from './CompaniesService';
+export type { CompaniesService } from './CompaniesService';
+export { MockMessagingService } from './MessagingService';
+export type { MessagingService } from './MessagingService';
+export { MockPaymentsService } from './PaymentsService';
+export type { PaymentsService } from './PaymentsService';
+export { MockNotificationsService } from './NotificationsService';
+export type { NotificationsService } from './NotificationsService';
+export { MockReviewsService } from './ReviewsService';
+export type { ReviewsService } from './ReviewsService';
+export { MockGeolocationService } from './GeolocationService';
+export type { GeolocationService } from './GeolocationService';
